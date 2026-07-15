@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: azure;
+    
+}
+nav{
+    
+    padding: 20px;
+    background-color: black;
+    
+}
+h1{
+    background-color: darkred;
+}
+h1,ul,li{
+    display: inline;
+}
+ul{
+    margin-left: 75%;
+    cursor: pointer;
+    background-color: aliceblue;
+}
+h4 {
+    padding-left: 70%;
+
+}
+
+    
+.chest img{
+    width: 750px;
+    height: 300px;
+    object-fit: contain;
+    display: inline;
+}
+.chest{
+     display:inline-block
+}
+.chest p{
+    padding-left: 20px;
+    text-align: center;
+    
+}
+.lat img{
+    width: 750px;
+    height: 300px;
+    object-fit: contain;
+  
+}
+.lat{
+     display:inline-block
+}
+.lat p{
+   padding-left: 30px;
+   text-align: center;
+
+}
+.shoulder img{
+    width: 750px;
+    height: 300px;
+    object-fit: contain;
+    
+}
+.shoulder{
+     display:inline-block
+     
+}
+.shoulder p{
+   padding-left: 30px;
+    text-align: center;
+}
+.tri img{
+    width: 750px;
+    height: 300px;
+    object-fit: contain;
+   
+  
+}
+.tri{
+     display:inline-block
+}
+.tri p{
+    padding-left: 20px;
+    text-align: center;
+    
+    
+}
+.bi img{
+    width: 750px;
+    height: 300px;
+    object-fit: contain;
+    
+   
+}
+.bi{
+     display:inline-block
+}
+.bi p{
+   padding-left: 30px;
+   text-align: center;
+}
+.leg img{
+    width: 750px;
+    height: 300px;
+    object-fit: contain; 
+}
+.leg{
+     display:inline-block
+     
+}
+.leg p{
+   padding-left: 30px;
+   text-align: center;
+}
+.about{
+    text-align: center;
+   
+}
+.contact{
+    text-align: center;
+}
+p{
+    background-color: silver;
+    font-display: block;
+}
+.about h2{
+    background-color: black;
+    color: brown;
+}
+.contact h2{
+    background-color: black;
+    color: brown;
+}
+.chest h2:hover{
+    color: blue;
+    cursor: pointer;
+}
+.lat h2:hover{
+    color: blue;
+    cursor: pointer;
+}
+.leg h2:hover{
+    color: blue;
+    cursor: pointer;
+}
+.shoulder h2:hover{
+    color: blue;
+    cursor: pointer;
+}
+.tri h2:hover{
+    color: blue;
+    cursor: pointer;
+}
+.bi h2:hover{
+    color: blue;
+    cursor: pointer;
+}
